@@ -136,4 +136,12 @@
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/aceeejlrz/leetCodes/tree/master/3360-stone-removal-game) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/aceeejlrz/leetCodes/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/aceeejlrz/leetCodes/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
