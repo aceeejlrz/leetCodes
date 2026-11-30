@@ -22,6 +22,7 @@
 | [0011-container-with-most-water](https://github.com/aceeejlrz/leetCodes/tree/master/0011-container-with-most-water) |
 | [0053-maximum-subarray](https://github.com/aceeejlrz/leetCodes/tree/master/0053-maximum-subarray) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aceeejlrz/leetCodes/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/aceeejlrz/leetCodes/tree/master/1357-apply-discount-every-n-orders) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aceeejlrz/leetCodes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aceeejlrz/leetCodes/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aceeejlrz/leetCodes/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -34,6 +35,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/aceeejlrz/leetCodes/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/aceeejlrz/leetCodes/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/aceeejlrz/leetCodes/tree/master/0013-roman-to-integer) |
+| [1357-apply-discount-every-n-orders](https://github.com/aceeejlrz/leetCodes/tree/master/1357-apply-discount-every-n-orders) |
 | [3934-smallest-unique-subarray](https://github.com/aceeejlrz/leetCodes/tree/master/3934-smallest-unique-subarray) |
 ## Linked List
 |  |
@@ -104,6 +106,7 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/aceeejlrz/leetCodes/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/aceeejlrz/leetCodes/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
