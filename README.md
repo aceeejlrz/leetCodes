@@ -149,4 +149,9 @@
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/aceeejlrz/leetCodes/tree/master/2076-process-restricted-friend-requests) |
+| [2359-find-closest-node-to-given-two-nodes](https://github.com/aceeejlrz/leetCodes/tree/master/2359-find-closest-node-to-given-two-nodes) |
+## Depth-First Search
+|  |
+| ------- |
+| [2359-find-closest-node-to-given-two-nodes](https://github.com/aceeejlrz/leetCodes/tree/master/2359-find-closest-node-to-given-two-nodes) |
 <!---LeetCode Topics End-->
