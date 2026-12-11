@@ -14,6 +14,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aceeejlrz/leetCodes/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aceeejlrz/leetCodes/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/aceeejlrz/leetCodes/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3983-subsequence-after-one-replacement](https://github.com/aceeejlrz/leetCodes/tree/master/3983-subsequence-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -78,6 +79,7 @@
 | [0005-longest-palindromic-substring](https://github.com/aceeejlrz/leetCodes/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/aceeejlrz/leetCodes/tree/master/0011-container-with-most-water) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aceeejlrz/leetCodes/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3983-subsequence-after-one-replacement](https://github.com/aceeejlrz/leetCodes/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
