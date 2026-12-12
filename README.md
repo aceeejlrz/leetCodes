@@ -27,6 +27,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aceeejlrz/leetCodes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aceeejlrz/leetCodes/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aceeejlrz/leetCodes/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aceeejlrz/leetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/aceeejlrz/leetCodes/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/aceeejlrz/leetCodes/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Hash Table
@@ -53,6 +54,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/aceeejlrz/leetCodes/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/aceeejlrz/leetCodes/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aceeejlrz/leetCodes/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aceeejlrz/leetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -98,12 +100,14 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/aceeejlrz/leetCodes/tree/master/0011-container-with-most-water) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aceeejlrz/leetCodes/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aceeejlrz/leetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/aceeejlrz/leetCodes/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
 |  |
 | ------- |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aceeejlrz/leetCodes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aceeejlrz/leetCodes/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aceeejlrz/leetCodes/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Design
 |  |
 | ------- |
