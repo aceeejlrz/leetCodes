@@ -25,6 +25,7 @@
 | [0053-maximum-subarray](https://github.com/aceeejlrz/leetCodes/tree/master/0053-maximum-subarray) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aceeejlrz/leetCodes/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/aceeejlrz/leetCodes/tree/master/1357-apply-discount-every-n-orders) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/aceeejlrz/leetCodes/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aceeejlrz/leetCodes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aceeejlrz/leetCodes/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aceeejlrz/leetCodes/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -89,6 +90,7 @@
 | [0005-longest-palindromic-substring](https://github.com/aceeejlrz/leetCodes/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/aceeejlrz/leetCodes/tree/master/0010-regular-expression-matching) |
 | [0053-maximum-subarray](https://github.com/aceeejlrz/leetCodes/tree/master/0053-maximum-subarray) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/aceeejlrz/leetCodes/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/aceeejlrz/leetCodes/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aceeejlrz/leetCodes/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/aceeejlrz/leetCodes/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -159,4 +161,8 @@
 |  |
 | ------- |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/aceeejlrz/leetCodes/tree/master/2359-find-closest-node-to-given-two-nodes) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/aceeejlrz/leetCodes/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
