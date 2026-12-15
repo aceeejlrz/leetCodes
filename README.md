@@ -25,6 +25,7 @@
 | [0053-maximum-subarray](https://github.com/aceeejlrz/leetCodes/tree/master/0053-maximum-subarray) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aceeejlrz/leetCodes/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/aceeejlrz/leetCodes/tree/master/1357-apply-discount-every-n-orders) |
+| [1992-find-all-groups-of-farmland](https://github.com/aceeejlrz/leetCodes/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aceeejlrz/leetCodes/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aceeejlrz/leetCodes/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/aceeejlrz/leetCodes/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -160,9 +161,15 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/aceeejlrz/leetCodes/tree/master/1992-find-all-groups-of-farmland) |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/aceeejlrz/leetCodes/tree/master/2359-find-closest-node-to-given-two-nodes) |
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/aceeejlrz/leetCodes/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aceeejlrz/leetCodes/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/aceeejlrz/leetCodes/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
